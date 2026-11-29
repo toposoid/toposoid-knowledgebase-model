@@ -19,7 +19,7 @@ package com.ideal.linked.toposoid.knowledgebase.model
 
 import play.api.libs.json.{Json, OWrites, Reads}
 
-case class KnowledgeBaseGlobalNode(documentId: String, filename:String, url:String, titleOfTopPage:String, totalPageNum:Int)
+case class KnowledgeBaseGlobalNode(documentId: String, filename:String, url:String, titleOfTopPage:String)
 
 object KnowledgeBaseGlobalNode {
   implicit val jsonWrites: OWrites[KnowledgeBaseGlobalNode] = Json.writes[KnowledgeBaseGlobalNode]
