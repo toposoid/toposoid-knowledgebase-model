@@ -5,21 +5,32 @@ Toposoid is a knowledge base construction platform.(see [Toposoid　Root Project
 [![Header Check](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action.yml)
 
 ## Requirements
-Scala version 3.3.6,   
-Sbt version 1.9.0
+- Scala version 3.3.6   
+- Sbt version 1.9.0
 
 ## Setup
 sbt publishLocal
 
 ## Usage
 ```scala
-import com.ideal.linked.toposoid.knowledgebase.model._
+//A foundational model definitions for describing knowledge in Toposoid.
+import com.ideal.linked.toposoid.knowledgebase.model._ 
+//Model definitions required for NLP processing in Toposoid.
 import com.ideal.linked.toposoid.knowledgebase.nlp.model._
+//Model definitions required for document processing in Toposoid.
+import com.ideal.linked.toposoid.knowledgebase.document.model._
+//Model definitions required for image processing in Toposoid.
 import com.ideal.linked.toposoid.knowledgebase.image.model._
+//Model definitions required for table processing in Toposoid.
+import com.ideal.linked.toposoid.knowledgebase.table.model._
+//Model definitions required for the knowledge registration process in Toposoid.
 import com.ideal.linked.toposoid.knowledgebase.regist.model._
+//Model definitions required for RDB operations during knowledge registration in Toposoid
+import com.ideal.linked.toposoid.knowledgebase.regist.rdb.model._
+//Model definitions required for Toposoid's vector DB.
 import com.ideal.linked.toposoid.knowledgebase.featurevector.model._
+//Model definitions required for vector DB search in Toposoid.
 import com.ideal.linked.toposoid.knowledgebase.search.model._
-import com.ideal.linked.toposoid.knowledgebase.state.model._
 ```
 
 ## Note
