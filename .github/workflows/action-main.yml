@@ -43,7 +43,7 @@ jobs:
   build-toposoid-scala-lib-base-arm64:
     needs: build-preparation
     uses: toposoid/toposoid-scala-lib/.github/workflows/action-base-build-push-arm64.yml@feature
-        with:
+    with:
       PJ_BRANCH: feature
       PJ_VERSION: 0.7-SNAPSHOT
     secrets: inherit  
