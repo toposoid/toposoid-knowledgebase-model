@@ -2,7 +2,7 @@
 This library defines a basic model commonly used in Toposoid projects.
 Toposoid is a knowledge base construction platform.(see [Toposoid　Root Project](https://github.com/toposoid/toposoid.git))
 
-[![Header Check](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action.yml)
+[![Build](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action-main.yml/badge.svg)](https://github.com/toposoid/toposoid-knowledgebase-model/actions/workflows/action-main.yml)
 
 ## Requirements
 - Scala version 3.3.6   
